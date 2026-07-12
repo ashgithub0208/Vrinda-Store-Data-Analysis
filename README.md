@@ -1,61 +1,74 @@
-# 📊 Vrinda Store Data Analysis Dashboard
+# 🛍️ Vrinda Store — Sales Data Analysis
 
-## Overview
+An end-to-end Excel analysis of ~31K e-commerce order records for **Vrinda Store**, a multi-channel apparel seller (Amazon, Flipkart, Myntra, Ajio, Meesho, Nalli). The workbook cleans raw order-level data and turns it into pivot-table-driven insights on sales trends, customer demographics, order fulfillment, and geography — packaged as an annual report dashboard.
 
-This project analyzes Vrinda Store's annual sales data using Microsoft Excel. An interactive dashboard was created using Pivot Tables, Pivot Charts, and Slicers to identify sales trends and customer behavior.
+## 📊 Project Overview
 
----
+Vrinda Store sells kurtas, sets, western dresses, sarees, and more across seven online channels. This project analyzes a full year of order data (Jan–Dec 2022) to answer key business questions:
 
-## Dashboard Preview
+- Which months and channels drive the most revenue?
+- How does spending differ between men and women, and across age groups?
+- What share of orders are cancelled, returned, or refunded?
+- Which Indian states generate the highest sales?
 
-![Dashboard](Dashboard.png)
+## 🗂️ Dataset
 
----
+| Detail | Value |
+|---|---|
+| Records | 31,047 order line items |
+| Unique orders | 28,471 |
+| Unique customers | 28,437 |
+| Date range | Jan 2022 – Dec 2022 |
+| Total sales | ₹2,12,76,377 |
+| States covered | 50 |
+| Sales channels | Amazon, Flipkart, Myntra, Ajio, Meesho, Nalli, Others |
 
-## Tools Used
+**Raw data columns:** Order ID, Customer ID, Gender, Age, Age Group, Date, Month, Order Status, Channel, SKU, Category, Size, Qty, Amount, Currency, Shipping City/State/Postal Code/Country, B2B flag.
 
-- Microsoft Excel
-- Pivot Tables
-- Pivot Charts
-- Slicers
-- Data Cleaning
-- Conditional Formatting
+## 🔧 Workbook Structure
 
----
+The Excel file (`Vrinda_Store_Data_Analysis_Project.xlsx`) contains:
 
-## Dashboard Features
+| Sheet | Purpose |
+|---|---|
+| `Vrinda Store` | Raw, cleaned order-level transaction data (the source table) |
+| `Sales Vs Orders` | Monthly pivot of total sales value vs. order count |
+| `Men Vs Women` | Sales split by gender |
+| `Age And Gender` | Order share by age group (Teenager / Adult / Senior) crossed with gender |
+| `Order Status` | Breakdown of Delivered, Cancelled, Returned, and Refunded orders |
+| `States` | Top revenue-generating Indian states |
+| `Channels` | Order share by sales channel |
+| `Vrinda Store Report 2026` | Consolidated annual report / dashboard view |
 
-- Orders vs Sales Analysis
-- Sales by Men vs Women
-- Order Status Distribution
-- Top 5 States by Sales
-- Orders by Age and Gender
-- Sales Channel Analysis
-- Interactive Filters (Month, Channel, Category)
+## 🔍 Key Insights
 
----
+- **Order fulfillment:** 92%+ of orders are successfully delivered; cancellations, returns, and refunds together account for a small but trackable slice of volume.
+- **Gender split:** Women's apparel drives roughly 60% of revenue over men's.
+- **Top states:** Maharashtra, Karnataka, Uttar Pradesh, Tamil Nadu, and Telangana are the leading markets by sales value.
+- **Channel mix:** Amazon is the dominant channel by order volume, followed by Myntra and Flipkart.
+- **Category demand:** Kurtas and Sets together make up the majority of items sold, ahead of Western Dresses, Tops, and Sarees.
 
-## Key Insights
+## 🛠️ Tools & Techniques
 
-- Women contributed **71%** of total sales.
-- **93%** of orders were successfully delivered.
-- Maharashtra generated the highest sales.
-- Adult women placed the highest number of orders.
-- The dashboard enables dynamic filtering for deeper business analysis.
+- **Microsoft Excel** — PivotTables & PivotCharts for aggregation and trend analysis
+- Data cleaning: standardizing city/state naming, handling multi-item orders, categorical grouping (age bands)
+- Cross-tabulation analysis (gender × age group, channel × order share)
 
----
+## 📁 Files
 
-## Files Included
+```
+Vrinda_Store_Data_Analysis_Project.xlsx   # Full workbook with raw data + pivot analysis + report sheet
+```
 
-- `Vrinda Store Data Analysis Project.xlsx`
-- `Dashboard.png`
+## 🚀 How to Use
 
----
+1. Download `Vrinda_Store_Data_Analysis_Project.xlsx`
+2. Open in Excel (or Google Sheets / LibreOffice Calc)
+3. Explore the `Vrinda Store Report 2026` sheet for the summarized dashboard view, or dive into individual pivot sheets for deeper cuts
+4. Click into any PivotTable and use "Refresh" or adjust field settings to explore the data further
 
-## Skills Demonstrated
+## 👤 Author
 
-- Excel Dashboard Development
-- Business Data Analysis
-- Data Visualization
-- Pivot Table Reporting
-- Business Insights
+**Ashmit Srivastava**
+📧 ashmitsrivastava0208@gmail.com
+🔗 [LinkedIn](https://linkedin.com/in/ashmit-srivastava0208) · [GitHub](https://github.com/ashgithub0208)
